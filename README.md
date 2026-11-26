@@ -66,7 +66,7 @@ football-lakehouse-xg/
 └── README.md
 
 1. Clone the Repository & Activate Virtual Environment
-git clone [https://github.com/domo727/football-lakehouse-xg.git](https://github.com/domo727/football-lakehouse-xg.git)
+git clone https://github.com/domo727/football-lakehouse-xg.git
 cd football-lakehouse-xg
 python -m venv .venv
 # Windows PowerShell:
