@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+Plaintext
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local Lakehouse Data & DuckDB
+data/
+*.duckdb
+*.duckdb.wal
